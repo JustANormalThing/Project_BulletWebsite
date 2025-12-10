@@ -1,25 +1,77 @@
 {% extends 'base.html' %}
 
+{% block title %}Project_Bullet{% endblock %}
+
 {% block content %}
-    <h1>{% block title %} Welcome to FlaskBlog {% endblock %}</h1>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+<link rel="stylesheet" href="static/css/style1.css">
+<section class="hero-section text-center py-5" style="background: linear-gradient(135deg, #2c3e50, #16a085); color: #fff;">
+  <div class="container position-relative">
+    <h1 class="display-3 font-weight-bold mb-4" style="text-shadow: 2px 2px 4px #000;">Project_Bullet</h1>
+    <p class="lead mb-4" style="text-shadow: 1px 1px 3px #000;">Сможешь ты добратся до конца и стать защитником!</p>
+    <a href="https://t.me/sdmgames/7" class="btn btn-lg btn-warning font-weight-bold" style="letter-spacing: 2px;">Скачать</a>
+  </div>
+</section>
+
+<section id="features" class="py-5 bg-dark text-light">
+  <div class="container">
+    <h2 class="text-center mb-4" style="font-family: 'Cursive', sans-serif;"></h2>
+    <div class="row text-center mb-4">
+      <div class="col-md-4 mb-3">
+        <div class="card bg-transparent border-light hover-glow">
+          <div class="card-body">
+            <i class="fas fa-bolt fa-3x mb-3 text-warning"></i>
+            <h4 class="card-title">Улучшения</h4>
+            <p class="card-text">Становись силние и быстрее(Like a shrine maiden).</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card bg-transparent border-light hover-glow">
+          <div class="card-body">
+            <i class="fas fa-star fa-3x mb-3 text-primary"></i>
+            <h4 class="card-title">Буть осторожен</h4>
+            <p class="card-text">Враги становится быстрее и умнее(The Strongest Fairy).</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card bg-transparent border-light hover-glow">
+          <div class="card-body">
+            <i class="fas fa-magic fa-3x mb-3 text-purple"></i>
+            <h4 class="card-title">Сохрани мир в спокои</h4>
+            <p class="card-text">Почуствай себе зацитником и спаси миры от ???.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="about" class="btn btn-warning btn-lg font-weight-bold">Узнай больше</a>
+    </div>
+  </div>
+<section class="py-5 bg-dark text-light">
+  <div class="container text-center">
+    <h2 class="mb-4">Featuring Touhou Inspiration(Идея взита из Touhou Project)</h2>
+    <p class="mb-4">Touhou Project, Master Spark!(This is so stupid i sound like ai that does not get things, i need to i add somting stupid)</p>
+  </div>
+</section>
+
+
+<section class="py-5 bg-dark text-light">
+  <div class="container text-center">
+    <h2 class="mb-4">Open source</h2>
+    <p class="mb-4">Проек с открытым кодом(Project with open source)
+    If you want do anything with this code you can and if you want to help also you can	
+    </p>
+  </div>
+</section>
+
+
+<section class="cta-section py-5 text-center" style="background: linear-gradient(135deg, #ff416c, #ff4b2b); color: #fff;">
+  <div class="container">
+    <h3 class="mb-3">Ты будшиь видит все в правде!</h3>
+    <p class="mb-4">Мир илюзий и надежы но и безумия</p>
+    <a href="#" class="btn btn-outline-light btn-lg font-weight-bold">Dont think</a>
+  </div>
+</section>
 {% endblock %}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
