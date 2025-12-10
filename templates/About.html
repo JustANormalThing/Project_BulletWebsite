@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>{% block title %} Welcome to About Page {% endblock %}</h1>
+  <div class="about-section">
+    <p>Мы занимаемся разработкай игр в разных жанрах наш новый релиз игра в жанре Bullet hell</p>
+  </div>
+	
+  <div class="about-section">
+    <h2 style="text-align:center">Project_Bullet игра в жанре Bullet hell</h2>
+    <p><h3  style="text-align:center">Что вас ждёт в этой игре?</h3>
+	<h3  style="text-align:center">Сейчас мы перечислим все достоинства нашего проекта</h3>
+	<h3> <ol>
+	<li>Игра в жанре Bullet Hell!</li>
+	<li>десятки уровней и орды врагов: Каждый уровень сложнее предыдущего, а враги умнее и злее!</li>
+	<li>Настоящая пиксельная графика!
+	<li>Система улучшений!
+	<li>Локальный мультиплеер (в разработке)
+	<li>Поддержка модов: Хочешь новых героев, врагов и уровней? Вся игра в твоих руках!
+	<li>Эпический саундтрек!</li> </ol></h3></p>
+	
+	<button style="text-align:center";id="downloadButton"> 
+		<a class="nav-link" href="https://t.me/sdmgames/7">Скачать</a> 
+	</button>
+  </div>
+
+
+<h2 style="text-align:center">Our Team</h2>
+<div class="row">
+  <div class="column">
+    <div class="card">
+      <img src="/w3images/team1.jpg" alt="Jane" style="width:100%">
+      <div class="container">
+        <h2>Jane Doe</h2>
+        <p class="title">CEO & Founder</p>
+        <p>Some text that describes me lorem ipsum ipsum lorem.</p>
+        <p>jane@example.com</p>
+        <p><button class="button">Contact</button></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <img src="/w3images/team2.jpg" alt="Mike" style="width:100%">
+      <div class="container">
+        <h2>Mike Ross</h2>
+        <p class="title">Art Director</p>
+        <p>Some text that describes me lorem ipsum ipsum lorem.</p>
+        <p>mike@example.com</p>
+        <p><button class="button">Contact</button></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="column">
+    <div class="card">
+      <img src="/w3images/team3.jpg" alt="John" style="width:100%">
+      <div class="container">
+        <h2>John Doe</h2>
+        <p class="title">Designer</p>
+        <p>Some text that describes me lorem ipsum ipsum lorem.</p>
+        <p>john@example.com</p>
+        <p><button class="button">Contact</button></p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
